@@ -24,9 +24,9 @@
  {
   "employer": "Bottomline Technologies Limited",
   "title": "Customer Success Manager",
-  "location": "UK, Theale (Reading)",
-  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
-  "posted": "2026-11-20",
+  "location": "United Kingdom",
+  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
+  "posted": "2026-09-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -35,9 +35,9 @@
  {
   "employer": "Bottomline Technologies Limited",
   "title": "Customer Success Manager",
-  "location": "United Kingdom",
-  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
-  "posted": "2026-09-03",
+  "location": "UK, Theale (Reading)",
+  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
+  "posted": "2026-11-20",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -125,7 +125,7 @@
   "title": "Account Manager, Life Sciences",
   "location": "Remote US",
   "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/8187025",
-  "posted": "2026-11-23",
+  "posted": "2026-12-01",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -231,28 +231,6 @@
   ]
  },
  {
-  "employer": "Instructure Global Limited",
-  "title": "Senior Learning Consultant - CANVAS (Required)",
-  "location": "US-REMOTE",
-  "url": "https://jobs.ashbyhq.com/instructure/20a71f96-a15e-4a2c-be1e-143e08baae27",
-  "posted": "2026-10-22",
-  "ats": "ashby",
-  "families": [
-   "B_corporate_ld"
-  ]
- },
- {
-  "employer": "Instructure Global Limited",
-  "title": "Customer Success Manager",
-  "location": "US-REMOTE",
-  "url": "https://jobs.ashbyhq.com/instructure/d3ec5323-4011-49c5-96d6-3961597fc9c7",
-  "posted": "2026-11-17",
-  "ats": "ashby",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
   "employer": "Intellego Education Services Limited",
   "title": "Admissions Officer",
   "location": "Rome Brighton College Rome",
@@ -261,17 +239,6 @@
   "ats": "pinpoint",
   "families": [
    "C_marketing_recruitment"
-  ]
- },
- {
-  "employer": "JUUL Labs UK Ltd",
-  "title": "Key Account Manager",
-  "location": "Remote-Illinois; Remote-Kentucky; Remote-Ohio",
-  "url": "https://job-boards.greenhouse.io/juullabs/jobs/8324970",
-  "posted": "2026-10-30",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
   ]
  },
  {
@@ -332,9 +299,9 @@
  {
   "employer": "NICE Systems UK Limited",
   "title": "Product Customer Success Manager",
-  "location": "United Kingdom - London",
-  "url": "https://boards.eu.greenhouse.io/nice/jobs/4877490101?gh_jid=4877490101",
-  "posted": "2026-08-28",
+  "location": "United Kingdom - Remote",
+  "url": "https://boards.eu.greenhouse.io/nice/jobs/4999942101?gh_jid=4999942101",
+  "posted": "2026-10-21",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -343,9 +310,9 @@
  {
   "employer": "NICE Systems UK Limited",
   "title": "Product Customer Success Manager",
-  "location": "United Kingdom - Remote",
-  "url": "https://boards.eu.greenhouse.io/nice/jobs/4999942101?gh_jid=4999942101",
-  "posted": "2026-10-21",
+  "location": "United Kingdom - London",
+  "url": "https://boards.eu.greenhouse.io/nice/jobs/4877490101?gh_jid=4877490101",
+  "posted": "2026-08-28",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -396,6 +363,17 @@
   ]
  },
  {
+  "employer": "Oxford International Education & Travel Ltd",
+  "title": "REGIONAL ACCOMMODATION & CLIENT SERVICES MANAGER",
+  "location": "Toronto Oxford International Toronto Centre",
+  "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
   "employer": "Oxford International School",
   "title": "Welfare Assistant - Residential",
   "location": "London EFL Programmes UK",
@@ -429,6 +407,17 @@
   ]
  },
  {
+  "employer": "Oxford International School",
+  "title": "REGIONAL ACCOMMODATION & CLIENT SERVICES MANAGER",
+  "location": "Toronto Oxford International Toronto Centre",
+  "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
   "employer": "Oxford International Study Abroad Programme Ltd",
   "title": "Welfare Assistant - Residential",
   "location": "London EFL Programmes UK",
@@ -455,6 +444,17 @@
   "title": "Client Services Coordinator Halifax",
   "location": "Halifax Oxford International Halifax Centre",
   "url": "https://joinus.oxfordinternational.com/en/postings/4e7a0e6a-833d-47db-ac76-8f42faa5b9af",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Oxford International Study Abroad Programme Ltd",
+  "title": "REGIONAL ACCOMMODATION & CLIENT SERVICES MANAGER",
+  "location": "Toronto Oxford International Toronto Centre",
+  "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
   "posted": "",
   "ats": "pinpoint",
   "families": [
