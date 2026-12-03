@@ -24,9 +24,9 @@
  {
   "employer": "Bottomline Technologies Limited",
   "title": "Customer Success Manager",
-  "location": "United Kingdom",
-  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
-  "posted": "2026-09-03",
+  "location": "UK, Theale (Reading)",
+  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
+  "posted": "2026-12-02",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -35,9 +35,9 @@
  {
   "employer": "Bottomline Technologies Limited",
   "title": "Customer Success Manager",
-  "location": "UK, Theale (Reading)",
-  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
-  "posted": "2026-11-20",
+  "location": "United Kingdom",
+  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
+  "posted": "2026-09-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -125,7 +125,7 @@
   "title": "Account Manager, Life Sciences",
   "location": "Remote US",
   "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/8187025",
-  "posted": "2026-12-01",
+  "posted": "2026-12-02",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -162,6 +162,17 @@
   "ats": "pinpoint",
   "families": [
    "B_corporate_ld"
+  ]
+ },
+ {
+  "employer": "Eleven Labs Ltd",
+  "title": "GTM Enablement - Onboarding & Operations",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
+  "posted": "2026-12-03",
+  "ats": "ashby",
+  "families": [
+   "D_edtech_customer"
   ]
  },
  {
@@ -228,17 +239,6 @@
   "ats": "ashby",
   "families": [
    "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Intellego Education Services Limited",
-  "title": "Admissions Officer",
-  "location": "Rome Brighton College Rome",
-  "url": "https://intellego-education.pinpointhq.com/en/postings/6793d03c-402a-4f27-9f2c-ac5d6a290ca2",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "C_marketing_recruitment"
   ]
  },
  {
@@ -495,17 +495,6 @@
   ]
  },
  {
-  "employer": "Red Bull Media House UK Ltd (RBMHUK)",
-  "title": "VCARB F1 Team - Brand Campaign & Activation Coordinator (Fixed -Term Contract)",
-  "location": "Milton Keynes England gb 52.0406224 -0.7594171 Milton Keynes, England, United Kingdom",
-  "url": "https://jobs.smartrecruiters.com/744000164360658",
-  "posted": "2026-11-30",
-  "ats": "smartrecruiters",
-  "families": [
-   "C_marketing_recruitment"
-  ]
- },
- {
   "employer": "SambaNova Systems UK Limited",
   "title": "Customer Success Manager",
   "location": "Remote - US",
@@ -716,21 +705,10 @@
  },
  {
   "employer": "Wunderkind Technologies UK Ltd",
-  "title": "Associate, Customer Success",
-  "location": "London, United Kingdom",
-  "url": "https://www.wunderkind.co/careers/?gh_jid=8398882",
-  "posted": "2026-11-26",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Wunderkind Technologies UK Ltd",
   "title": "Customer Success Manager",
   "location": "New York; Remote",
   "url": "https://www.wunderkind.co/careers/?gh_jid=8170814",
-  "posted": "2026-11-27",
+  "posted": "2026-12-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -741,7 +719,7 @@
   "title": "Customer Success Manager, UK",
   "location": "London, United Kingdom; Remote",
   "url": "https://www.wunderkind.co/careers/?gh_jid=8236762",
-  "posted": "2026-11-27",
+  "posted": "2026-12-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -752,7 +730,7 @@
   "title": "Programmatic Account Manager",
   "location": "Remote",
   "url": "https://www.wunderkind.co/careers/?gh_jid=8330857",
-  "posted": "2026-11-26",
+  "posted": "2026-12-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -763,7 +741,7 @@
   "title": "Senior Customer Success Manager, UK",
   "location": "London, United Kingdom",
   "url": "https://www.wunderkind.co/careers/?gh_jid=8300488",
-  "posted": "2026-11-26",
+  "posted": "2026-12-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -774,7 +752,7 @@
   "title": "Technical Solutions Consultant",
   "location": "Remote",
   "url": "https://www.wunderkind.co/careers/?gh_jid=8334788",
-  "posted": "2026-11-26",
+  "posted": "2026-12-03",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
