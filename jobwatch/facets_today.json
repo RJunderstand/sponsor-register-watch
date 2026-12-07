@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T14:26:00Z",
- "run_date": "2026-12-06",
+ "generated": "2026-12-07T17:00:31Z",
+ "run_date": "2026-12-07",
  "floor": 33400,
  "facets_swept": [
   "pr-marketing-sales-and-communication",
@@ -15,14 +15,483 @@
   "other"
  ],
  "counts": {
-  "raw": 205,
-  "unique": 172,
-  "kept": 0,
-  "seen_before": 108,
-  "excluded_title": 31,
-  "gate1": 8,
+  "raw": 201,
+  "unique": 167,
+  "kept": 20,
+  "seen_before": 86,
+  "excluded_title": 29,
+  "gate1": 7,
   "gate2": 25
  },
  "note": "Gate 1 and Gate 2 applied mechanically. Gate 3 and Gate 4 need the JD.",
- "jobs": []
+ "jobs": [
+  {
+   "advert_id": "1096509",
+   "title": "Learning Designer",
+   "employer": "Imperial College London",
+   "department": "Lifelong Learning",
+   "location": "London",
+   "salary_raw": "£48,246 to £58,318\n                                    per annum",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW790/learning-designer",
+   "facet": "student-services",
+   "families": [
+    "A_he_learning_tech"
+   ],
+   "salary_bottom": 48246,
+   "salary_top": 58318,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Imperial College London (HR)",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096504",
+   "title": "Education Support Advisor",
+   "employer": "University of Exeter",
+   "department": "Education and Academic Services",
+   "location": "Penryn, Hybrid",
+   "salary_raw": "From £34,630\n                                    on Grade E depending on experience and skill set",
+   "closes": "04 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW781/education-support-advisor",
+   "facet": "administrative",
+   "families": [
+    "K_student_support"
+   ],
+   "salary_bottom": 34630,
+   "salary_top": 34630,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Exeter",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096476",
+   "title": "Marketing Officer (Performance and Digital Marketing)",
+   "employer": "UCL",
+   "department": "School of Management",
+   "location": "London, Hybrid",
+   "salary_raw": "£44,861 to £55,099\n                                    Grade 7 including London Allowance",
+   "closes": "17 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW730/marketing-officer-performance-and-digital-marketing",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [
+    "C_marketing_recruitment"
+   ],
+   "salary_bottom": 44861,
+   "salary_top": 55099,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "CROESUS DIGITAL MARKETING LIMITED T/A SOCIAL NUCLEUS",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1095638",
+   "title": "Student Academic Career and Employment Adviser",
+   "employer": "ICON College of Technology and Management",
+   "department": "",
+   "location": "London",
+   "salary_raw": "£42,000 to £44,000\n                                    depending on qualifications and experience (pro-rata for a part-time post holder)",
+   "closes": "31 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTU617/student-academic-career-and-employment-adviser",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [
+    "K_student_support"
+   ],
+   "salary_bottom": 42000,
+   "salary_top": 44000,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "UK MANAGEMENT COLLEGE LTD",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096466",
+   "title": "Executive Assistant & Department Coordinator",
+   "employer": "Imperial College London",
+   "department": "Lifelong Learning",
+   "location": "London, Hybrid",
+   "salary_raw": "£42,505 to £47,213\n                                    per annum",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW714/executive-assistant-and-department-coordinator",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 42505,
+   "salary_top": 47213,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Imperial College London (HR)",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096458",
+   "title": "Undergraduate Programme Manager",
+   "employer": "London School of Economics and Political Science",
+   "department": "Department of Sociology",
+   "location": "London",
+   "salary_raw": "Not Specified",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW693/undergraduate-programme-manager",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": null,
+   "salary_top": null,
+   "salary_note": "SALARY_UNKNOWN",
+   "gate2": "未知",
+   "register_match": {
+    "matched_name": "The London School of Economics and Political Science",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096511",
+   "title": "Project Manager",
+   "employer": "University of Oxford",
+   "department": "Nuffield Department of Surgical Sciences",
+   "location": "Oxford",
+   "salary_raw": "£40,178 to £48,700\n                                    per annum (including the Oxford University Weighting of £1,730 per annum – pro rata for part-time). Grade 7",
+   "closes": "05 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW799/project-manager",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 1730,
+   "salary_top": 48700,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "University of Oxford",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096423",
+   "title": "Department Operations Managers",
+   "employer": "University of Bath",
+   "department": "Faculty of Engineering & Design",
+   "location": "Bath",
+   "salary_raw": "£39,560 to £46,970\n                                    Grade 7",
+   "closes": "08 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW614/department-operations-managers",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 39560,
+   "salary_top": 46970,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Bath College",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096413",
+   "title": "Finance Systems BI & Data Manager",
+   "employer": "University of Sheffield",
+   "department": "Department of Finance",
+   "location": "Sheffield, Hybrid",
+   "salary_raw": "£49,798 to £59,390",
+   "closes": "10 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW597/finance-systems-bi-and-data-manager",
+   "facet": "library-services-data-and-information-management",
+   "families": [],
+   "salary_bottom": 49798,
+   "salary_top": 59390,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The University of Sheffield",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096449",
+   "title": "Partner Scientist, Sovereign Lanaguage Modelling",
+   "employer": "The Alan Turing Institute",
+   "department": "Fundamental Research Directorate",
+   "location": "London",
+   "salary_raw": "£96,000 to £115,000",
+   "closes": "11 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW662/partner-scientist-sovereign-lanaguage-modelling",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 96000,
+   "salary_top": 115000,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The Alan Turing Institute",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096445",
+   "title": "Partner Scientist, AI for Physical Systems",
+   "employer": "The Alan Turing Institute",
+   "department": "Fundamental Research Directorate",
+   "location": "London",
+   "salary_raw": "£96,000 to £115,000\n                                    per annum",
+   "closes": "11 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW659/partner-scientist-ai-for-physical-systems",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 96000,
+   "salary_top": 115000,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The Alan Turing Institute",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096525",
+   "title": "RIG Strategy Manager",
+   "employer": "University of Glasgow",
+   "department": "University Services - Information Services",
+   "location": "Glasgow",
+   "salary_raw": "£51,258 to £59,390\n                                    per annum (Grade 8)",
+   "closes": "14 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW818/rig-strategy-manager",
+   "facet": "it-services",
+   "families": [],
+   "salary_bottom": 51258,
+   "salary_top": 59390,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Glasgow",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1095567",
+   "title": "Engagement Manager",
+   "employer": "UCL",
+   "department": "Library, Culture, Collections and Open Science (LCCOS)",
+   "location": "London, Hybrid",
+   "salary_raw": "£43,981 to £54,019",
+   "closes": "17 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTU508/engagement-manager",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 43981,
+   "salary_top": 54019,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "CROESUS DIGITAL MARKETING LIMITED T/A SOCIAL NUCLEUS",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096189",
+   "title": "Engagement Manager (Fixed-Term Contract)",
+   "employer": "UCL",
+   "department": "Library, Culture, Collections and Open Science (LCCOS)",
+   "location": "London, Hybrid",
+   "salary_raw": "£43,981 to £54,019",
+   "closes": "17 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTV857/engagement-manager-fixed-term-contract",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 43981,
+   "salary_top": 54019,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "CROESUS DIGITAL MARKETING LIMITED T/A SOCIAL NUCLEUS",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096467",
+   "title": "Senior Trial Manager",
+   "employer": "Queen Mary University of London",
+   "department": "Wolfson Institute of Population Health",
+   "location": "London",
+   "salary_raw": "£45,174 to £52,790\n                                    per annum",
+   "closes": "17 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTW713/senior-trial-manager",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 45174,
+   "salary_top": 52790,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Queen Mary University of London",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096419",
+   "title": "Research Governance Manager (Human Health Data)",
+   "employer": "The Francis Crick Institute",
+   "department": "Human Biology Facility",
+   "location": "London",
+   "salary_raw": "From £50,383\n                                    with benefits, subject to skills & experience",
+   "closes": "18 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW608/research-governance-manager-human-health-data",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 50383,
+   "salary_top": 50383,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The Francis Crick Institute Limited",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096477",
+   "title": "Education Administrator (Taught Programmes)",
+   "employer": "UCL",
+   "department": "Faculty of Mathematical and Physical Sciences (MAPS)",
+   "location": "London, Hybrid",
+   "salary_raw": "£37,162 to £43,749",
+   "closes": "18 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW733/education-administrator-taught-programmes",
+   "facet": "student-services",
+   "families": [],
+   "salary_bottom": 37162,
+   "salary_top": 43749,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "CROESUS DIGITAL MARKETING LIMITED T/A SOCIAL NUCLEUS",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096403",
+   "title": "Senior Project Manager",
+   "employer": "University of Warwick",
+   "department": "Warwick Medical School - Health Sciences",
+   "location": "Coventry, University of Warwick",
+   "salary_raw": "£48,337 to £57,666\n                                    per annum (pro rata if part-time).",
+   "closes": "20 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW362/senior-project-manager",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 48337,
+   "salary_top": 57666,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Warwick",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096534",
+   "title": "Business Support Coordinator and PA",
+   "employer": "University of Leeds",
+   "department": "Professional Services - Strategy & Planning Office",
+   "location": "Leeds",
+   "salary_raw": "£30,180 to £33,662\n                                    per annum (pro-rata) (Grade 5)",
+   "closes": "21 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW845/business-support-coordinator-and-pa",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 30180,
+   "salary_top": 33662,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "HOLISTIC HEALTHCARE LEEDS T/A HOLISTIC HEALTHCARE CAMBRIDGE LTD",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1096508",
+   "title": "Project Manager (S&E)",
+   "employer": "Queen Mary University of London",
+   "department": "Faculty of Science and Engineering",
+   "location": "London",
+   "salary_raw": "£45,174 to £52,790\n                                    per annum",
+   "closes": "28 Dec",
+   "url": "https://www.jobs.ac.uk/job/DTW789/project-manager-sande",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 45174,
+   "salary_top": 52790,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Queen Mary University of London",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  }
+ ]
 }
