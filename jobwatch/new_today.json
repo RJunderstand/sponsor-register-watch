@@ -1,80 +1,25 @@
 {
- "generated": "2026-12-07",
- "count": 7,
+ "generated": "2026-12-08",
+ "count": 2,
  "jobs": [
   {
-   "employer": "Oxford International Education & Travel Ltd",
-   "title": "HubSpot Marketing Executive",
-   "location": "London London HQ",
-   "url": "https://joinus.oxfordinternational.com/en/postings/4534b237-fc4a-4572-a818-46447020160e",
-   "posted": "",
-   "ats": "pinpoint",
+   "employer": "Docebo UK Limited",
+   "title": "Product Solutions Consultant - German Speaking",
+   "location": "London, UK",
+   "url": "https://jobs.ashbyhq.com/docebo/8f7d065b-fdf1-4f26-a1dc-1e0bd7f378ac",
+   "posted": "2026-12-07",
+   "ats": "ashby",
    "families": [
-    "C_marketing_recruitment"
+    "D_edtech_customer"
    ]
   },
   {
-   "employer": "Oxford International School",
-   "title": "HubSpot Marketing Executive",
-   "location": "London London HQ",
-   "url": "https://joinus.oxfordinternational.com/en/postings/4534b237-fc4a-4572-a818-46447020160e",
-   "posted": "",
-   "ats": "pinpoint",
-   "families": [
-    "C_marketing_recruitment"
-   ]
-  },
-  {
-   "employer": "Oxford International Study Abroad Programme Ltd",
-   "title": "HubSpot Marketing Executive",
-   "location": "London London HQ",
-   "url": "https://joinus.oxfordinternational.com/en/postings/4534b237-fc4a-4572-a818-46447020160e",
-   "posted": "",
-   "ats": "pinpoint",
-   "families": [
-    "C_marketing_recruitment"
-   ]
-  },
-  {
-   "employer": "NICE Systems UK Limited",
-   "title": "Technical Sales Enablement Manager",
-   "location": "United Kingdom - London",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058085101?gh_jid=5058085101",
+   "employer": "SambaNova Systems UK Limited",
+   "title": "Customer Success Escalation Manager",
+   "location": "Remote - US",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6282586004",
    "posted": "2026-12-07",
    "ats": "greenhouse",
-   "families": [
-    "D_edtech_customer"
-   ]
-  },
-  {
-   "employer": "Oxford International Education & Travel Ltd",
-   "title": "Regional Accommodation & Client Services Manager",
-   "location": "Toronto Oxford International Toronto Centre",
-   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
-   "posted": "",
-   "ats": "pinpoint",
-   "families": [
-    "D_edtech_customer"
-   ]
-  },
-  {
-   "employer": "Oxford International School",
-   "title": "Regional Accommodation & Client Services Manager",
-   "location": "Toronto Oxford International Toronto Centre",
-   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
-   "posted": "",
-   "ats": "pinpoint",
-   "families": [
-    "D_edtech_customer"
-   ]
-  },
-  {
-   "employer": "Oxford International Study Abroad Programme Ltd",
-   "title": "Regional Accommodation & Client Services Manager",
-   "location": "Toronto Oxford International Toronto Centre",
-   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
-   "posted": "",
-   "ats": "pinpoint",
    "families": [
     "D_edtech_customer"
    ]

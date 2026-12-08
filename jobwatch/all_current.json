@@ -26,7 +26,7 @@
   "title": "Customer Success Manager",
   "location": "UK, Theale (Reading)",
   "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
-  "posted": "2026-12-02",
+  "posted": "2026-12-08",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -37,7 +37,7 @@
   "title": "Customer Success Manager",
   "location": "United Kingdom",
   "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
-  "posted": "2026-09-03",
+  "posted": "2026-12-08",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -121,11 +121,22 @@
   ]
  },
  {
+  "employer": "Docebo UK Limited",
+  "title": "Product Solutions Consultant - German Speaking",
+  "location": "London, UK",
+  "url": "https://jobs.ashbyhq.com/docebo/8f7d065b-fdf1-4f26-a1dc-1e0bd7f378ac",
+  "posted": "2026-12-07",
+  "ats": "ashby",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
   "employer": "Domino Data Lab Limited",
   "title": "Account Manager, Life Sciences",
   "location": "Remote US",
   "url": "https://job-boards.greenhouse.io/dominodatalab/jobs/8187025",
-  "posted": "2026-12-02",
+  "posted": "2026-12-07",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -144,17 +155,6 @@
  },
  {
   "employer": "Elemis",
-  "title": "Account Manager",
-  "location": "London John Lewis, Westfield Stratford",
-  "url": "https://careers.elemis.com/en/postings/421ce6d6-dd39-48de-baa7-4ed780ed03ae",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Elemis",
   "title": "Learning and Development Specialist",
   "location": "London Head Office, London",
   "url": "https://careers.elemis.com/en/postings/de634624-f01b-4b66-a5b7-c983917e6b76",
@@ -162,6 +162,17 @@
   "ats": "pinpoint",
   "families": [
    "B_corporate_ld"
+  ]
+ },
+ {
+  "employer": "Elemis",
+  "title": "Account Manager",
+  "location": "London John Lewis, Westfield Stratford",
+  "url": "https://careers.elemis.com/en/postings/edbcb587-9ee6-4385-b4c5-1e58bee1c2d5",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
   ]
  },
  {
@@ -298,32 +309,10 @@
  },
  {
   "employer": "NICE Systems UK Limited",
-  "title": "Product Customer Success Manager",
-  "location": "United Kingdom - Remote",
-  "url": "https://boards.eu.greenhouse.io/nice/jobs/4999942101?gh_jid=4999942101",
-  "posted": "2026-10-21",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "NICE Systems UK Limited",
-  "title": "Senior Product Customer Success Manager",
-  "location": "United Kingdom - Remote",
-  "url": "https://boards.eu.greenhouse.io/nice/jobs/4999951101?gh_jid=4999951101",
-  "posted": "2026-10-21",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "NICE Systems UK Limited",
   "title": "Technical Sales Enablement Manager",
   "location": "United Kingdom - London",
   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058085101?gh_jid=5058085101",
-  "posted": "2026-12-07",
+  "posted": "2026-12-08",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -353,17 +342,6 @@
  },
  {
   "employer": "Oxford International Education & Travel Ltd",
-  "title": "Client Services Coordinator Halifax",
-  "location": "Halifax Oxford International Halifax Centre",
-  "url": "https://joinus.oxfordinternational.com/en/postings/4e7a0e6a-833d-47db-ac76-8f42faa5b9af",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Oxford International Education & Travel Ltd",
   "title": "Regional Accommodation & Client Services Manager",
   "location": "Toronto Oxford International Toronto Centre",
   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
@@ -408,17 +386,6 @@
  },
  {
   "employer": "Oxford International School",
-  "title": "Client Services Coordinator Halifax",
-  "location": "Halifax Oxford International Halifax Centre",
-  "url": "https://joinus.oxfordinternational.com/en/postings/4e7a0e6a-833d-47db-ac76-8f42faa5b9af",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Oxford International School",
   "title": "Regional Accommodation & Client Services Manager",
   "location": "Toronto Oxford International Toronto Centre",
   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
@@ -459,17 +426,6 @@
   "ats": "pinpoint",
   "families": [
    "K_student_support"
-  ]
- },
- {
-  "employer": "Oxford International Study Abroad Programme Ltd",
-  "title": "Client Services Coordinator Halifax",
-  "location": "Halifax Oxford International Halifax Centre",
-  "url": "https://joinus.oxfordinternational.com/en/postings/4e7a0e6a-833d-47db-ac76-8f42faa5b9af",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "D_edtech_customer"
   ]
  },
  {
@@ -514,6 +470,17 @@
   "ats": "greenhouse",
   "families": [
    "F_quality_compliance"
+  ]
+ },
+ {
+  "employer": "SambaNova Systems UK Limited",
+  "title": "Customer Success Escalation Manager",
+  "location": "Remote - US",
+  "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6282586004",
+  "posted": "2026-12-07",
+  "ats": "greenhouse",
+  "families": [
+   "D_edtech_customer"
   ]
  },
  {
