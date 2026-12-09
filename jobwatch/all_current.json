@@ -110,11 +110,33 @@
   ]
  },
  {
+  "employer": "Digital Science & Research Solutions Limited",
+  "title": "Solutions Enablement Specialist, Overleaf",
+  "location": "UK",
+  "url": "https://digitalscience.pinpointhq.com/en/postings/e28d4084-f610-4ba5-b5c1-0b14107cc964",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
   "employer": "Docebo UK Limited",
   "title": "Technical Account Manager",
   "location": "London, UK",
   "url": "https://jobs.ashbyhq.com/docebo/e765bf7a-ac13-4108-aeef-0961dfa4d130",
   "posted": "2026-09-08",
+  "ats": "ashby",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Docebo UK Limited",
+  "title": "Product Solutions Consultant",
+  "location": "London, UK",
+  "url": "https://jobs.ashbyhq.com/docebo/ed005812-532e-49ab-a532-bc0937a1c8e2",
+  "posted": "2026-12-08",
   "ats": "ashby",
   "families": [
    "D_edtech_customer"
@@ -151,17 +173,6 @@
   "ats": "pinpoint",
   "families": [
    "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Elemis",
-  "title": "Learning and Development Specialist",
-  "location": "London Head Office, London",
-  "url": "https://careers.elemis.com/en/postings/de634624-f01b-4b66-a5b7-c983917e6b76",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "B_corporate_ld"
   ]
  },
  {
@@ -312,7 +323,7 @@
   "title": "Technical Sales Enablement Manager",
   "location": "United Kingdom - London",
   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058085101?gh_jid=5058085101",
-  "posted": "2026-12-08",
+  "posted": "2026-12-09",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -459,6 +470,28 @@
   "ats": "ashby",
   "families": [
    "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Portsmouth Hospitals University NHS Trust",
+  "title": "Corporate Governance Officer",
+  "location": "Portsmouth England gb Queen Alexandra Hosp, Southwick Hill Road, Cosham, Portsmouth, PO6 3LY PO6 3LY 50.84977 -1.07054 Portsmouth, England, United Kingdom",
+  "url": "https://jobs.smartrecruiters.com/744000166239259",
+  "posted": "2026-12-09",
+  "ats": "smartrecruiters",
+  "families": [
+   "F_quality_compliance"
+  ]
+ },
+ {
+  "employer": "Portsmouth Hospitals University NHS Trust",
+  "title": "Leisure and Wellbeing Assistant",
+  "location": "Portsmouth England gb Queen Alexandra Hosp, Southwick Hill Road, Cosham, Portsmouth, PO6 3LY PO6 3LY 50.84977 -1.07054 Portsmouth, England, United Kingdom",
+  "url": "https://jobs.smartrecruiters.com/744000166201309",
+  "posted": "2026-12-09",
+  "ats": "smartrecruiters",
+  "families": [
+   "K_student_support"
   ]
  },
  {

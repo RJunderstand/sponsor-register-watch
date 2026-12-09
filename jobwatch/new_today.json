@@ -1,27 +1,49 @@
 {
- "generated": "2026-12-08",
- "count": 2,
+ "generated": "2026-12-09",
+ "count": 4,
  "jobs": [
   {
+   "employer": "Digital Science & Research Solutions Limited",
+   "title": "Solutions Enablement Specialist, Overleaf",
+   "location": "UK",
+   "url": "https://digitalscience.pinpointhq.com/en/postings/e28d4084-f610-4ba5-b5c1-0b14107cc964",
+   "posted": "",
+   "ats": "pinpoint",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
    "employer": "Docebo UK Limited",
-   "title": "Product Solutions Consultant - German Speaking",
+   "title": "Product Solutions Consultant",
    "location": "London, UK",
-   "url": "https://jobs.ashbyhq.com/docebo/8f7d065b-fdf1-4f26-a1dc-1e0bd7f378ac",
-   "posted": "2026-12-07",
+   "url": "https://jobs.ashbyhq.com/docebo/ed005812-532e-49ab-a532-bc0937a1c8e2",
+   "posted": "2026-12-08",
    "ats": "ashby",
    "families": [
     "D_edtech_customer"
    ]
   },
   {
-   "employer": "SambaNova Systems UK Limited",
-   "title": "Customer Success Escalation Manager",
-   "location": "Remote - US",
-   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6282586004",
-   "posted": "2026-12-07",
-   "ats": "greenhouse",
+   "employer": "Portsmouth Hospitals University NHS Trust",
+   "title": "Corporate Governance Officer",
+   "location": "Portsmouth England gb Queen Alexandra Hosp, Southwick Hill Road, Cosham, Portsmouth, PO6 3LY PO6 3LY 50.84977 -1.07054 Portsmouth, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/744000166239259",
+   "posted": "2026-12-09",
+   "ats": "smartrecruiters",
    "families": [
-    "D_edtech_customer"
+    "F_quality_compliance"
+   ]
+  },
+  {
+   "employer": "Portsmouth Hospitals University NHS Trust",
+   "title": "Leisure and Wellbeing Assistant",
+   "location": "Portsmouth England gb Queen Alexandra Hosp, Southwick Hill Road, Cosham, Portsmouth, PO6 3LY PO6 3LY 50.84977 -1.07054 Portsmouth, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/744000166201309",
+   "posted": "2026-12-09",
+   "ats": "smartrecruiters",
+   "families": [
+    "K_student_support"
    ]
   }
  ]
