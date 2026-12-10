@@ -111,9 +111,42 @@
  },
  {
   "employer": "Digital Science & Research Solutions Limited",
+  "title": "Associate PM and Onboarding Specialist",
+  "location": "Boston  Boston, US Remote",
+  "url": "https://digitalscience.pinpointhq.com/en/postings/c0eb5ec5-795c-4836-950e-27887db4bd20",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Digital Science & Research Solutions Limited",
+  "title": "Key Account Manager-Academic",
+  "location": "Boston  Boston, US Remote",
+  "url": "https://digitalscience.pinpointhq.com/en/postings/8ed88c96-85eb-4eaf-8894-a1836e41d624",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Digital Science & Research Solutions Limited",
   "title": "Solutions Enablement Specialist, Overleaf",
-  "location": "UK",
+  "location": "London London, UK",
   "url": "https://digitalscience.pinpointhq.com/en/postings/e28d4084-f610-4ba5-b5c1-0b14107cc964",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Digital Science & Research Solutions Limited",
+  "title": "Solutions Enablement Specialist, Overleaf",
+  "location": "Boston  Boston, US Remote",
+  "url": "https://digitalscience.pinpointhq.com/en/postings/45424f63-dd87-4596-a260-d984b6d21994",
   "posted": "",
   "ats": "pinpoint",
   "families": [
@@ -237,17 +270,6 @@
   "url": "https://boards.greenhouse.io/honor/jobs/8909956002?gh_jid=8909956002",
   "posted": "2026-12-04",
   "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Instructure Global Limited",
-  "title": "Sr. Customer Success Manager",
-  "location": "US-REMOTE",
-  "url": "https://jobs.ashbyhq.com/instructure/7947f857-080e-4a65-a93c-7fb4c8f2cfc6",
-  "posted": "2026-11-03",
-  "ats": "ashby",
   "families": [
    "D_edtech_customer"
   ]
@@ -533,6 +555,17 @@
   "location": "Remote",
   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7598665003",
   "posted": "2026-11-02",
+  "ats": "greenhouse",
+  "families": [
+   "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Sigma Computing UK Limited",
+  "title": "EMEA Sales Enablement Business Partner",
+  "location": "London, UK",
+  "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8230120003",
+  "posted": "2026-12-10",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
