@@ -1,5 +1,72 @@
 {
- "generated": "2026-12-13",
- "count": 0,
- "jobs": []
+ "generated": "2026-12-14",
+ "count": 6,
+ "jobs": [
+  {
+   "employer": "NICE Systems UK Limited",
+   "title": "Technical Sales Enablement Manager",
+   "location": "United Kingdom - Remote",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058085101?gh_jid=5058085101",
+   "posted": "2026-12-14",
+   "ats": "greenhouse",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
+   "employer": "Oxford International Education & Travel Ltd",
+   "title": "Regional Accommodation & Client Services Manager",
+   "location": "Halifax Oxford International Halifax Centre",
+   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
+   "posted": "",
+   "ats": "pinpoint",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
+   "employer": "Oxford International School",
+   "title": "Regional Accommodation & Client Services Manager",
+   "location": "Halifax Oxford International Halifax Centre",
+   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
+   "posted": "",
+   "ats": "pinpoint",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
+   "employer": "Oxford International Study Abroad Programme Ltd",
+   "title": "Regional Accommodation & Client Services Manager",
+   "location": "Halifax Oxford International Halifax Centre",
+   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
+   "posted": "",
+   "ats": "pinpoint",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
+   "employer": "WPP Media UK Limited",
+   "title": "Senior Associate, Business Analyst, Global Client Solutions",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5181217008",
+   "posted": "2026-12-14",
+   "ats": "greenhouse",
+   "families": [
+    "J_process_ops"
+   ]
+  },
+  {
+   "employer": "Bath Spa University",
+   "title": "Student Support Lead",
+   "location": "Birmingham Birmingham",
+   "url": "https://bathspa.pinpointhq.com/en/postings/bd8836b2-dec8-4557-9e40-bb663a99f9dd",
+   "posted": "",
+   "ats": "pinpoint",
+   "families": [
+    "K_student_support"
+   ]
+  }
+ ]
 }

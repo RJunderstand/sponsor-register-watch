@@ -11,6 +11,17 @@
   ]
  },
  {
+  "employer": "Bath Spa University",
+  "title": "Student Support Lead",
+  "location": "Birmingham Birmingham",
+  "url": "https://bathspa.pinpointhq.com/en/postings/bd8836b2-dec8-4557-9e40-bb663a99f9dd",
+  "posted": "",
+  "ats": "pinpoint",
+  "families": [
+   "K_student_support"
+  ]
+ },
+ {
   "employer": "Black Kite Studios Ltd",
   "title": "PR & Content Manager",
   "location": "London England gb Featherstone Street EC1Y 51.5246108 -0.0884741 London, England, United Kingdom",
@@ -24,8 +35,8 @@
  {
   "employer": "Bottomline Technologies Limited",
   "title": "Customer Success Manager",
-  "location": "United Kingdom",
-  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
+  "location": "UK, Theale (Reading)",
+  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
   "posted": "2026-12-08",
   "ats": "greenhouse",
   "families": [
@@ -35,8 +46,8 @@
  {
   "employer": "Bottomline Technologies Limited",
   "title": "Customer Success Manager",
-  "location": "UK, Theale (Reading)",
-  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8938971002",
+  "location": "United Kingdom",
+  "url": "https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8323809002",
   "posted": "2026-12-08",
   "ats": "greenhouse",
   "families": [
@@ -321,9 +332,9 @@
  {
   "employer": "NICE Systems UK Limited",
   "title": "Technical Sales Enablement Manager",
-  "location": "United Kingdom - London",
+  "location": "United Kingdom - Remote",
   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058085101?gh_jid=5058085101",
-  "posted": "2026-12-11",
+  "posted": "2026-12-14",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -354,7 +365,7 @@
  {
   "employer": "Oxford International Education & Travel Ltd",
   "title": "Regional Accommodation & Client Services Manager",
-  "location": "Toronto Oxford International Toronto Centre",
+  "location": "Halifax Oxford International Halifax Centre",
   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
   "posted": "",
   "ats": "pinpoint",
@@ -398,7 +409,7 @@
  {
   "employer": "Oxford International School",
   "title": "Regional Accommodation & Client Services Manager",
-  "location": "Toronto Oxford International Toronto Centre",
+  "location": "Halifax Oxford International Halifax Centre",
   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
   "posted": "",
   "ats": "pinpoint",
@@ -442,7 +453,7 @@
  {
   "employer": "Oxford International Study Abroad Programme Ltd",
   "title": "Regional Accommodation & Client Services Manager",
-  "location": "Toronto Oxford International Toronto Centre",
+  "location": "Halifax Oxford International Halifax Centre",
   "url": "https://joinus.oxfordinternational.com/en/postings/7aed876a-d0fe-4faa-9dee-b747a7c8b0d6",
   "posted": "",
   "ats": "pinpoint",
@@ -462,14 +473,14 @@
   ]
  },
  {
-  "employer": "PLATFORMED LTD",
-  "title": "Customer Success Manager, Audit",
-  "location": "London Office",
-  "url": "https://jobs.ashbyhq.com/platformed/ecd40af2-d085-4f84-8d5d-0f13aa6ed43f",
-  "posted": "2026-11-05",
-  "ats": "ashby",
+  "employer": "Portsmouth Hospitals University NHS Trust",
+  "title": "Leisure and Wellbeing Assistant",
+  "location": "Portsmouth England gb Queen Alexandra Hosp, Southwick Hill Road, Cosham, Portsmouth, PO6 3LY PO6 3LY 50.84977 -1.07054 Portsmouth, England, United Kingdom",
+  "url": "https://jobs.smartrecruiters.com/744000166894940",
+  "posted": "2026-12-14",
+  "ats": "smartrecruiters",
   "families": [
-   "D_edtech_customer"
+   "K_student_support"
   ]
  },
  {
@@ -481,17 +492,6 @@
   "ats": "smartrecruiters",
   "families": [
    "F_quality_compliance"
-  ]
- },
- {
-  "employer": "Portsmouth Hospitals University NHS Trust",
-  "title": "Leisure and Wellbeing Assistant",
-  "location": "Portsmouth England gb Queen Alexandra Hosp, Southwick Hill Road, Cosham, Portsmouth, PO6 3LY PO6 3LY 50.84977 -1.07054 Portsmouth, England, United Kingdom",
-  "url": "https://jobs.smartrecruiters.com/744000166201309",
-  "posted": "2026-12-09",
-  "ats": "smartrecruiters",
-  "families": [
-   "K_student_support"
   ]
  },
  {
@@ -518,43 +518,10 @@
  },
  {
   "employer": "Sigma Computing UK Limited",
-  "title": "Customer Success Architect",
-  "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7598665003",
-  "posted": "2026-11-02",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Sigma Computing UK Limited",
   "title": "EMEA Sales Enablement Business Partner",
   "location": "London, UK",
-  "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8230120003",
-  "posted": "2026-12-10",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Sigma Computing UK Limited",
-  "title": "Enterprise Customer Success Manager - EMEA",
-  "location": "London, UK",
-  "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8043817003",
-  "posted": "2026-10-24",
-  "ats": "greenhouse",
-  "families": [
-   "D_edtech_customer"
-  ]
- },
- {
-  "employer": "Sigma Computing UK Limited",
-  "title": "Senior Partner Account Manager - EMEA",
-  "location": "London, England, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7814249003",
-  "posted": "2026-11-02",
+  "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8231677003",
+  "posted": "2026-12-14",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -657,6 +624,17 @@
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "WPP Media UK Limited",
+  "title": "Senior Associate, Business Analyst, Global Client Solutions",
+  "location": "London, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5181217008",
+  "posted": "2026-12-14",
+  "ats": "greenhouse",
+  "families": [
+   "J_process_ops"
   ]
  },
  {
