@@ -308,17 +308,6 @@
   ]
  },
  {
-  "employer": "Multiverse Group Limited",
-  "title": "Technical Instructional Designer (AI Programmes)",
-  "location": "London",
-  "url": "https://jobs.ashbyhq.com/multiverse/5e2c6d02-a513-451b-a486-3405841a0e40",
-  "posted": "2026-11-05",
-  "ats": "ashby",
-  "families": [
-   "A_he_learning_tech"
-  ]
- },
- {
   "employer": "NICE Systems UK Limited",
   "title": "Partner Success Manager, Technical Lead",
   "location": "United Kingdom - London",
@@ -334,7 +323,7 @@
   "title": "Technical Sales Enablement Manager",
   "location": "United Kingdom - Remote",
   "url": "https://boards.eu.greenhouse.io/nice/jobs/5058085101?gh_jid=5058085101",
-  "posted": "2026-12-14",
+  "posted": "2026-12-15",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -701,6 +690,18 @@
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
+  ]
+ },
+ {
+  "employer": "Study Group Limited",
+  "title": "Student Wellbeing and Engagement Officer",
+  "location": "Leeds, West Yorkshire, United Kingdom",
+  "url": "https://studygroupuk.applytojob.com/apply/MxCSqwAeA3/Student-Wellbeing-And-Engagement-Officer",
+  "posted": "",
+  "ats": "jazzhr",
+  "families": [
+   "C_marketing_recruitment",
+   "K_student_support"
   ]
  }
 ]
