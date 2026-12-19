@@ -1,5 +1,39 @@
 {
- "generated": "2026-12-18",
- "count": 0,
- "jobs": []
+ "generated": "2026-12-19",
+ "count": 3,
+ "jobs": [
+  {
+   "employer": "Digital Science & Research Solutions Limited",
+   "title": "Key Account Manager-Academic",
+   "location": "Boston  Eastern/Central US Remote",
+   "url": "https://digitalscience.pinpointhq.com/en/postings/8ed88c96-85eb-4eaf-8894-a1836e41d624",
+   "posted": "",
+   "ats": "pinpoint",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
+   "employer": "Multiverse Group Limited",
+   "title": "Onboarding Partner - 12 month FTC",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/multiverse/e4c04272-e7b9-4e7a-8693-7c31dda8da6e",
+   "posted": "2026-12-18",
+   "ats": "ashby",
+   "families": [
+    "D_edtech_customer"
+   ]
+  },
+  {
+   "employer": "Multiverse Group Limited",
+   "title": "Onboarding Manager - 12 month FTC",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/multiverse/878e020b-bd28-4ce2-b1a9-b8656d00bd73",
+   "posted": "2026-12-18",
+   "ats": "ashby",
+   "families": [
+    "D_edtech_customer"
+   ]
+  }
+ ]
 }
