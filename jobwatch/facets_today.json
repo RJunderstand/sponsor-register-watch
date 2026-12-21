@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T10:50:58Z",
- "run_date": "2026-12-20",
+ "generated": "2026-12-21T12:59:32Z",
+ "run_date": "2026-12-21",
  "floor": 33400,
  "facets_swept": [
   "pr-marketing-sales-and-communication",
@@ -15,14 +15,579 @@
   "other"
  ],
  "counts": {
-  "raw": 203,
-  "unique": 166,
-  "kept": 0,
-  "seen_before": 103,
+  "raw": 207,
+  "unique": 172,
+  "kept": 24,
+  "seen_before": 82,
   "excluded_title": 34,
-  "gate1": 7,
-  "gate2": 22
+  "gate1": 6,
+  "gate2": 26
  },
  "note": "Gate 1 and Gate 2 applied mechanically. Gate 3 and Gate 4 need the JD.",
- "jobs": []
+ "jobs": [
+  {
+   "advert_id": "1098047",
+   "title": "Academic Governance Officer",
+   "employer": "Arden University",
+   "department": "Quality and Registry",
+   "location": "Coventry, Hybrid",
+   "salary_raw": "£34,000 to £37,000\n                                    per annum",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA772/academic-governance-officer",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [
+    "F_quality_compliance"
+   ],
+   "salary_bottom": 34000,
+   "salary_top": 37000,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Arden University",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097984",
+   "title": "Mental Health Mentor",
+   "employer": "University of Warwick",
+   "department": "Wellbeing and Safeguarding - Disability Services",
+   "location": "Coventry, University of Warwick",
+   "salary_raw": "£37,369 to £46,049\n                                    per annum, pro rata.",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA681/mental-health-mentor",
+   "facet": "student-services",
+   "families": [
+    "K_student_support"
+   ],
+   "salary_bottom": 37369,
+   "salary_top": 46049,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Warwick",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098008",
+   "title": "Quality Assurance Manager",
+   "employer": "University of Sheffield",
+   "department": "School of Medicine & Population Health",
+   "location": "Sheffield, Hybrid",
+   "salary_raw": "£39,560 to £52,788",
+   "closes": "04 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA708/quality-assurance-manager",
+   "facet": "legal-compliance-and-policy",
+   "families": [
+    "F_quality_compliance"
+   ],
+   "salary_bottom": 39560,
+   "salary_top": 52788,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The University of Sheffield",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097993",
+   "title": "Programme Coordinator - Finance MSc Programmes Suite",
+   "employer": "Imperial College London",
+   "department": "Business School",
+   "location": "London, Hybrid",
+   "salary_raw": "£42,505 to £47,213\n                                    per annum",
+   "closes": "08 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA690/programme-coordinator-finance-msc-programmes-suite",
+   "facet": "administrative",
+   "families": [
+    "E_learning_ops"
+   ],
+   "salary_bottom": 42505,
+   "salary_top": 47213,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Imperial College London (HR)",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098094",
+   "title": "Content Designer (Fixed Term)",
+   "employer": "University of Nottingham",
+   "department": "Digital and Technology Services Central",
+   "location": "Nottingham",
+   "salary_raw": "£36,320 to £48,337\n                                    per annum, depending on skills and experience.",
+   "closes": "11 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA853/content-designer-fixed-term",
+   "facet": "web-design-and-development",
+   "families": [
+    "G_content_multimedia"
+   ],
+   "salary_bottom": 36320,
+   "salary_top": 48337,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Nottingham College",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098016",
+   "title": "Digital Engagement Officer",
+   "employer": "Cardiff University",
+   "department": "School of Global Humanities",
+   "location": "Cardiff",
+   "salary_raw": "£34,630 to £37,369\n                                    per annum, pro-rata for hours worked (Grade 5)",
+   "closes": "18 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA722/digital-engagement-officer",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [
+    "C_marketing_recruitment"
+   ],
+   "salary_bottom": 34630,
+   "salary_top": 37369,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Cardiff University",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097998",
+   "title": "Strategic Change & Engagement Partner",
+   "employer": "University of Plymouth",
+   "department": "Strategic Change & Engagement Partner",
+   "location": "Devon, Plymouth",
+   "salary_raw": "£40,704 to £46,970\n                                    per annum - Grade 7",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA695/strategic-change-and-engagement-partner",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 40704,
+   "salary_top": 46970,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Plymouth",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097981",
+   "title": "Project Manager (Fixed Term)",
+   "employer": "University of Cambridge",
+   "department": "Department of Clinical Neurosciences",
+   "location": "Cambridge",
+   "salary_raw": "£43,099 to £57,666",
+   "closes": "03 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA678/project-manager-fixed-term",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 43099,
+   "salary_top": 57666,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The University of Cambridge",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098063",
+   "title": "Executive Assistant",
+   "employer": "University of Oxford",
+   "department": "Blavatnik School of Government",
+   "location": "Oxford",
+   "salary_raw": "£36,360 to £42,434\n                                    (with a discretionary range to £46,082) p.a - Grade 6",
+   "closes": "08 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA798/executive-assistant",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 36360,
+   "salary_top": 46082,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Oxford",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098032",
+   "title": "Sustainability Data & Reporting Officer",
+   "employer": "University of Leeds",
+   "department": "Sustainability",
+   "location": "Leeds",
+   "salary_raw": "£30,180 to £33,662\n                                    per annum",
+   "closes": "10 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA747/sustainability-data-and-reporting-officer",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 30180,
+   "salary_top": 33662,
+   "salary_note": "",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "HOLISTIC HEALTHCARE LEEDS T/A HOLISTIC HEALTHCARE CAMBRIDGE LTD",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098098",
+   "title": "Digital Experience Officer (Fixed Term) DTS807526",
+   "employer": "University of Nottingham",
+   "department": "Digital and Technology Services Central",
+   "location": "Nottingham",
+   "salary_raw": "£30,335 to £37,175\n                                    per annum, depending on skills and experience.",
+   "closes": "11 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA857/digital-experience-officer-fixed-term-dts807526",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 30335,
+   "salary_top": 37175,
+   "salary_note": "",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "Nottingham College",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097124",
+   "title": "Commercialisation & Business Development Manager (CBDM)",
+   "employer": "University of Birmingham Enterprise Ltd",
+   "department": "",
+   "location": "Birmingham",
+   "salary_raw": "£45,000\n                                    starting salary commensurate with experience + discretionary performance-related bonus of up to 15% p.a.",
+   "closes": "11 Jan",
+   "url": "https://www.jobs.ac.uk/job/DTY368/commercialisation-and-business-development-manager-cbdm",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 45000,
+   "salary_top": 45000,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University College Birmingham",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098071",
+   "title": "IT Systems Support Officer",
+   "employer": "The University of Edinburgh",
+   "department": "CAHSS / Edinburgh College of Art / Information Technical and Technology Services (ITTS)",
+   "location": "Edinburgh, Hybrid/On-site",
+   "salary_raw": "Grade UE06: £35,302 - £40,704 per annum, pro-rata if part-time",
+   "closes": "11 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA809/it-systems-support-officer",
+   "facet": "it-services",
+   "families": [],
+   "salary_bottom": 35302,
+   "salary_top": 40704,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Edinburgh",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098090",
+   "title": "Digital Project Manager (Fixed Term)",
+   "employer": "University of Nottingham",
+   "department": "Digital and Technology Services Central",
+   "location": "Nottingham",
+   "salary_raw": "£36,320 to £48,337\n                                    per annum, depending on skills and experience.",
+   "closes": "11 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA843/digital-project-manager-fixed-term",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 36320,
+   "salary_top": 48337,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Nottingham College",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098009",
+   "title": "International Partnerships Coordinator",
+   "employer": "University of Sheffield",
+   "department": "Communications & External Relations",
+   "location": "Sheffield, Hybrid",
+   "salary_raw": "£32,722 to £37,369\n                                    per annum. Potential to progress to £40,704 per annum through sustained exceptional contribution.",
+   "closes": "15 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA709/international-partnerships-coordinator",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 32722,
+   "salary_top": 40704,
+   "salary_note": "",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "The University of Sheffield",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098025",
+   "title": "Communications Manager",
+   "employer": "University of Cambridge",
+   "department": "Sidney Sussex College",
+   "location": "Cambridge",
+   "salary_raw": "£40,578 to £48,178\n                                    points 35-41 on the Sidney Sussex Salary Spine, depending on experience",
+   "closes": "15 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA739/communications-manager",
+   "facet": "pr-marketing-sales-and-communication",
+   "families": [],
+   "salary_bottom": 40578,
+   "salary_top": 48178,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The University of Cambridge",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098066",
+   "title": "Year 5 Course Administration & Finance Officer",
+   "employer": "University of Oxford",
+   "department": "Nuffield Department of Primary Care Health Sciences",
+   "location": "Oxford",
+   "salary_raw": "£32,716 to £38,050\n                                    per annum with a discretionary range to £41,290 per annum (pro rata). Grade 5",
+   "closes": "15 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA802/year-5-course-administration-and-finance-officer",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 32716,
+   "salary_top": 41290,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "University of Oxford",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098080",
+   "title": "Assessment and Curriculum Support Manager",
+   "employer": "Royal Agricultural University",
+   "department": "Registry, Academic Services",
+   "location": "Cirencester",
+   "salary_raw": "£35,302 to £41,885\n                                    per annum, Grade 7",
+   "closes": "17 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA828/assessment-and-curriculum-support-manager",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 35302,
+   "salary_top": 41885,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "Royal Agricultural University",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097989",
+   "title": "Patient/Public Involvement and Engagement Manager",
+   "employer": "University of Bristol",
+   "department": "Epidemiology and Health Data Science",
+   "location": "Bristol",
+   "salary_raw": "£40,704 to £45,641\n                                    per annum pro rata, Grade: I",
+   "closes": "17 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA686/patient-public-involvement-and-engagement-manager",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 40704,
+   "salary_top": 45641,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Bristol",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098040",
+   "title": "Doctoral Network Project Manager - EDI-MSK (MSCA-DN)",
+   "employer": "University of Leeds",
+   "department": "School of Mechanical Engineering",
+   "location": "Leeds",
+   "salary_raw": "£34,630 to £40,704\n                                    per annum pro-rata",
+   "closes": "18 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA760/doctoral-network-project-manager-edi-msk-msca-dn",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 34630,
+   "salary_top": 40704,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "HOLISTIC HEALTHCARE LEEDS T/A HOLISTIC HEALTHCARE CAMBRIDGE LTD",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097988",
+   "title": "Collections Relocation Project Coordinator",
+   "employer": "University of East Anglia",
+   "department": "Faculty of Arts and Humanities",
+   "location": "Norwich",
+   "salary_raw": "£38,784\n                                    per annum, with an annual increment up to £46,049 per annum.",
+   "closes": "18 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA685/collections-relocation-project-coordinator",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 38784,
+   "salary_top": 46049,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of East Anglia",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1098033",
+   "title": "Project Manager",
+   "employer": "University of Oxford",
+   "department": "Oxford Centre for Immuno-Oncology",
+   "location": "Oxford",
+   "salary_raw": "£50,067 to £59,396\n                                    with a discretionary range to £64,724 p.a. Standard Grade 8. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata)",
+   "closes": "20 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA751/project-manager",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 1730,
+   "salary_top": 64724,
+   "salary_note": "CHECK_HOURS",
+   "gate2": "需谈薪至门槛以上",
+   "register_match": {
+    "matched_name": "University of Oxford",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097979",
+   "title": "Postgraduate Administrator",
+   "employer": "University of Cambridge",
+   "department": "St Catharine's College",
+   "location": "Cambridge",
+   "salary_raw": "£35,000 to £40,000\n                                    pa, depending on skills and experience.",
+   "closes": "22 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA676/postgraduate-administrator",
+   "facet": "administrative",
+   "families": [],
+   "salary_bottom": 35000,
+   "salary_top": 40000,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "The University of Cambridge",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  },
+  {
+   "advert_id": "1097985",
+   "title": "Innovation Development Specialist",
+   "employer": "University of Oxford",
+   "department": "",
+   "location": "Oxford",
+   "salary_raw": "£40,178 to £48,700\n                                    per annum",
+   "closes": "25 Jan",
+   "url": "https://www.jobs.ac.uk/job/DUA682/innovation-development-specialist",
+   "facet": "project-management-and-consulting",
+   "families": [],
+   "salary_bottom": 40178,
+   "salary_top": 48700,
+   "salary_note": "",
+   "gate2": "达标",
+   "register_match": {
+    "matched_name": "University of Oxford",
+    "rating": "Worker (A rating)",
+    "route": "Skilled Worker",
+    "skilled_worker": true
+   },
+   "gate3_gate4": "unassessed"
+  }
+ ]
 }
