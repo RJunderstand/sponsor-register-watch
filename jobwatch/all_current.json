@@ -81,7 +81,7 @@
   "title": "Customer Success Manager (French & English Language Skills)",
   "location": "United Kingdom",
   "url": "https://job-boards.greenhouse.io/commvault/jobs/5469593008",
-  "posted": "2026-12-16",
+  "posted": "2026-12-22",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -298,10 +298,21 @@
  },
  {
   "employer": "NICE Systems UK Limited",
-  "title": "Partner Success Manager, Technical Lead",
+  "title": "Senior AI Adoption Consultant",
   "location": "United Kingdom - London",
-  "url": "https://boards.eu.greenhouse.io/nice/jobs/4851456101?gh_jid=4851456101",
-  "posted": "2026-11-20",
+  "url": "https://boards.eu.greenhouse.io/nice/jobs/5087304101?gh_jid=5087304101",
+  "posted": "2026-12-22",
+  "ats": "greenhouse",
+  "families": [
+   "H_ai_governance"
+  ]
+ },
+ {
+  "employer": "NICE Systems UK Limited",
+  "title": "Senior Sales Enablement Manager",
+  "location": "United Kingdom - Remote",
+  "url": "https://boards.eu.greenhouse.io/nice/jobs/5082872101?gh_jid=5082872101",
+  "posted": "2026-12-22",
   "ats": "greenhouse",
   "families": [
    "D_edtech_customer"
@@ -341,17 +352,6 @@
   ]
  },
  {
-  "employer": "Oxford International Education & Travel Ltd",
-  "title": "HubSpot Marketing Executive",
-  "location": "London London HQ",
-  "url": "https://joinus.oxfordinternational.com/en/postings/4534b237-fc4a-4572-a818-46447020160e",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "C_marketing_recruitment"
-  ]
- },
- {
   "employer": "Oxford International School",
   "title": "Welfare Assistant - Residential",
   "location": "London EFL Programmes UK",
@@ -374,17 +374,6 @@
   ]
  },
  {
-  "employer": "Oxford International School",
-  "title": "HubSpot Marketing Executive",
-  "location": "London London HQ",
-  "url": "https://joinus.oxfordinternational.com/en/postings/4534b237-fc4a-4572-a818-46447020160e",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "C_marketing_recruitment"
-  ]
- },
- {
   "employer": "Oxford International Study Abroad Programme Ltd",
   "title": "Welfare Assistant - Residential",
   "location": "London EFL Programmes UK",
@@ -404,17 +393,6 @@
   "ats": "pinpoint",
   "families": [
    "K_student_support"
-  ]
- },
- {
-  "employer": "Oxford International Study Abroad Programme Ltd",
-  "title": "HubSpot Marketing Executive",
-  "location": "London London HQ",
-  "url": "https://joinus.oxfordinternational.com/en/postings/4534b237-fc4a-4572-a818-46447020160e",
-  "posted": "",
-  "ats": "pinpoint",
-  "families": [
-   "C_marketing_recruitment"
   ]
  },
  {
