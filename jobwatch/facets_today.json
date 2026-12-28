@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T11:48:40Z",
- "run_date": "2026-12-27",
+ "generated": "2026-12-28T14:18:10Z",
+ "run_date": "2026-12-28",
  "floor": 33400,
  "facets_swept": [
   "pr-marketing-sales-and-communication",
@@ -15,12 +15,12 @@
   "other"
  ],
  "counts": {
-  "raw": 215,
-  "unique": 178,
+  "raw": 214,
+  "unique": 177,
   "kept": 0,
   "seen_before": 104,
   "excluded_title": 39,
-  "gate1": 15,
+  "gate1": 14,
   "gate2": 20
  },
  "note": "Gate 1 and Gate 2 applied mechanically. Gate 3 and Gate 4 need the JD.",
